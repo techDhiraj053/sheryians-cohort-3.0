@@ -1,16 +1,15 @@
-# Sheryians Cohort 3.0 — Daily Learning Log
+# Sheryians Cohort 3.0 — Assignments & Projects
 
-My daily learning log from Sheryians Cohort 3.0 — what I learned, explained my way. Assignments and projects.
+My work from Sheryians Cohort 3.0 — assignments and projects.
 
 ## About
 
-I'm Dhiraj Kumar Singh, a Full Stack Developer (MERN) and MCA graduate, currently learning with Sheryians Cohort 3.0. This repository is my public learning journal — every day after class, I write down what I understood, in my own words, and keep the assignments and projects that came with it.
+I'm Dhiraj Kumar Singh, a Full Stack Developer (MERN) and MCA graduate, currently learning with Sheryians Cohort 3.0. This repository holds the assignments and projects from the course.
 
 The goal is simple: learn in public, stay consistent, and build a record of real progress.
 
 ## Structure
 
-- `notes/` — one file per class/day: what the class covered and what I understood, explained simply.
 - `assignments/` — WorkDir assignment code, one folder per assignment.
 - `screenshots/` — screenshots of my own code and its output.
 
@@ -20,7 +19,7 @@ The goal is simple: learn in public, stay consistent, and build a record of real
 | --- | --- |
 | Cohort | Sheryians Cohort 3.0 (joined Oct 2026) |
 | Focus | Full-stack → Applied AI Engineer |
-| Notes | Updated daily after each live class |
+| Assignments | Added as the course progresses |
 
 ## Connect
 
